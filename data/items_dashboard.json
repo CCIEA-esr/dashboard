@@ -29,7 +29,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv0",
-        "dateWindow": [1639011698670.5068, 1796691698670.5068],
+        "dateWindow": [1639090497551.4866, 1796770497551.4866],
         "width": "700",
         "height": "300"
       },
@@ -7731,7 +7731,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv1",
-        "dateWindow": [1639011709543.9438, 1796691709543.9438],
+        "dateWindow": [1639090505208.7356, 1796770505208.7356],
         "width": "700",
         "height": "300"
       },
@@ -16479,7 +16479,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv2",
-        "dateWindow": [1788915713923.0747, 1796691713923.0747],
+        "dateWindow": [1788994510538.5701, 1796770510538.5701],
         "width": "700",
         "height": "300"
       },
@@ -16504,9 +16504,9 @@
         "1967-01-01T00:00:00Z"
       ],
       "maxT": [
-        "2026-12-06T00:00:00Z",
-        "2026-12-06T00:00:00Z",
-        "2026-12-06T00:00:00Z"
+        "2026-12-07T00:00:00Z",
+        "2026-12-07T00:00:00Z",
+        "2026-12-07T00:00:00Z"
       ],
       "inst": [
         "NOAA/SWFSC/ERD",
@@ -17045,6 +17045,12 @@
           "-6.2056437",
           "25.915691",
           "0.2477178"
+        ],
+        [
+          "2026-12-07T00:00:00Z",
+          "-12.860775",
+          "122.22469",
+          "-13.241309"
         ]
       ]
     },
@@ -17074,7 +17080,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv3",
-        "dateWindow": [1639011719149.9097, 1796691719149.9097],
+        "dateWindow": [1639090514563.564, 1796770514563.564],
         "width": "700",
         "height": "300"
       },
@@ -21095,7 +21101,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv4",
-        "dateWindow": [1639011745532.1157, 1796691745532.1157],
+        "dateWindow": [1639090547075.8113, 1796770547075.8113],
         "width": "700",
         "height": "300"
       },
