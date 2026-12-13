@@ -29,7 +29,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv0",
-        "dateWindow": [1639371218251.4866, 1797051218251.4866],
+        "dateWindow": [1639453101308.01, 1797133101308.01],
         "width": "700",
         "height": "300"
       },
@@ -7731,7 +7731,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv1",
-        "dateWindow": [1639371229334.7834, 1797051229334.7834],
+        "dateWindow": [1639453113486.8247, 1797133113486.8247],
         "width": "700",
         "height": "300"
       },
@@ -16479,7 +16479,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv2",
-        "dateWindow": [1789275233736.4224, 1797051233736.4224],
+        "dateWindow": [1789357118277.437, 1797133118277.437],
         "width": "700",
         "height": "300"
       },
@@ -16504,9 +16504,9 @@
         "1967-01-01T00:00:00Z"
       ],
       "maxT": [
-        "2026-12-10T00:00:00Z",
-        "2026-12-10T00:00:00Z",
-        "2026-12-10T00:00:00Z"
+        "2026-12-11T00:00:00Z",
+        "2026-12-11T00:00:00Z",
+        "2026-12-11T00:00:00Z"
       ],
       "inst": [
         "NOAA/SWFSC/ERD",
@@ -16524,12 +16524,6 @@
         "m^3/s/100m coastline"
       ],
       "data": [
-        [
-          "2026-09-14T00:00:00Z",
-          "-3.2269053",
-          "162.58342",
-          "145.55154"
-        ],
         [
           "2026-09-15T00:00:00Z",
           "22.365341",
@@ -17051,6 +17045,12 @@
           "-227.42786",
           "11.466175",
           "-32.210094"
+        ],
+        [
+          "2026-12-11T00:00:00Z",
+          "-39.8199",
+          "50.74461",
+          "74.41183"
         ]
       ]
     },
@@ -17080,7 +17080,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv3",
-        "dateWindow": [1639371238633.6831, 1797051238633.6831],
+        "dateWindow": [1639453123126.8657, 1797133123126.8657],
         "width": "700",
         "height": "300"
       },
@@ -21101,7 +21101,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv4",
-        "dateWindow": [1639371264859.2788, 1797051264859.2788],
+        "dateWindow": [1639453154801.5051, 1797133154801.5051],
         "width": "700",
         "height": "300"
       },
